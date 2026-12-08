@@ -17,6 +17,16 @@ Economic participation infrastructure for emerging markets across Africa: ultra-
 | **Baobab** · ultra-light classifieds app · *petites annonces ultra-légères* | [baobab.zone](https://baobab.zone) |
 | **Baobab Delivery** · cargo delivery from Namibia to its neighbours, grown from Kumba, our first freight pilot in the DRC · *fret de la Namibie vers les pays voisins, issu de Kumba, notre premier pilote de fret en RDC* | [baobab.delivery](https://baobab.delivery) |
 
+## Private repositories · Dépôts privés
+
+| | |
+|---|---|
+| **baobab** · Baobab platform · *plateforme Baobab* | in active development · *en développement actif* |
+| **baobab-delivery** · Baobab Delivery | in active development · *en développement actif* |
+| **kumba** · freight exchange PWA, first pilot in the DRC · *bourse de fret, premier pilote en RDC* | grew into Baobab Delivery · *devenu Baobab Delivery* |
+
+Code access for investors and partners on request: [invest@baobab.email](mailto:invest@baobab.email) · *Accès au code pour investisseurs et partenaires sur demande.*
+
 ## Links · Liens
 - Investors · Investisseurs : https://baobab.zone/investors/
 - Website · Site : https://baobab.zone/
