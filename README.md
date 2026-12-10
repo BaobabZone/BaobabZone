@@ -15,13 +15,14 @@ Economic participation infrastructure for emerging markets across Africa: ultra-
 | | |
 |---|---|
 | **Baobab** · ultra-light classifieds app · *petites annonces ultra-légères* | [baobab.zone](https://baobab.zone) |
-| **Baobab Delivery** · cargo delivery from Namibia to its neighbours, grown from Kumba, our first freight pilot in the DRC · *fret de la Namibie vers les pays voisins, issu de Kumba, notre premier pilote de fret en RDC* | [baobab.delivery](https://baobab.delivery) |
+| **Baobab live demo** · try it as a buyer, a seller or a small shop · *essayez en acheteur, vendeur ou petite boutique* | [demo.baobab.zone/try](https://demo.baobab.zone/try) |
+| **BaoGo · Baobab Delivery** · freight exchange in Southern Africa: return loads, groupage, trucks across borders from Walvis Bay to its neighbours; grown from Kumba, our first freight pilot in the DRC · *bourse de fret en Afrique australe : retours à charge, groupage, camions transfrontaliers ; issue de Kumba, notre premier pilote de fret en RDC* | [baobab.delivery](https://baobab.delivery) |
 
 ## Private repositories · Dépôts privés
 
 | | |
 |---|---|
-| **baobab** · Baobab platform · *plateforme Baobab* | in active development · *en développement actif* |
+| **baobab-app** · Baobab platform · *plateforme Baobab* | in active development · *en développement actif* |
 | **baobab-delivery** · Baobab Delivery | in active development · *en développement actif* |
 | **kumba** · freight exchange PWA, first pilot in the DRC · *bourse de fret, premier pilote en RDC* | grew into Baobab Delivery · *devenu Baobab Delivery* |
 
